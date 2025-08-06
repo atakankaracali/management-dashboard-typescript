@@ -2,6 +2,8 @@
 
 Moneliq is a modern, accessible, and fully tested currency management dashboard built with Next.js, TypeScript, Tailwind CSS, and Zustand. It features OTP login, dark and light theming, and a fast, responsive user experience.
 
+Deployment: https://management-monaliq.vercel.app/
+
 ---
 
 ## Features
