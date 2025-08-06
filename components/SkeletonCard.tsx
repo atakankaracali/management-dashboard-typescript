@@ -1,4 +1,3 @@
-// components/SkeletonCard.tsx
 export default function SkeletonCard() {
   return (
     <div className="animate-pulse bg-white dark:bg-gray-800 p-6 rounded-md shadow-md max-w-md mx-auto mt-16 space-y-4">

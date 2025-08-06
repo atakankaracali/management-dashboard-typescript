@@ -30,7 +30,7 @@ export const useCurrencyStore = create<State>((set, get) => ({
   search: '',
   sort: 'name',
   order: 'asc',
-  error: null, // ✅ Eklendi
+  error: null,
 
   setError: (err) => set({ error: err }),
 

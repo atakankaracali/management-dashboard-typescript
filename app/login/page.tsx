@@ -2,7 +2,6 @@ import LoginForm from '../../components/LoginForm'
 import '../../styles/login.css'
 
 export default function LoginPage() {
-  // Account type'ı localStorage'dan veya member olarak al
   const accountType =
     typeof window !== 'undefined'
       ? window.localStorage.getItem('accountType') || 'member'

@@ -23,7 +23,6 @@ import DashboardPage from '../../app/dashboard/page'
 
 describe('DashboardPage Integration', () => {
   it('renders search input and currency list', () => {
-    // Store'u mockla
     jest.mock('../../stores/useCurrencyStore', () => ({
       useCurrencyStore: () => ({
         currencies: [{ id: '1', name: 'USD', symbol: '$', code: 'USD' }],
