@@ -1,0 +1,32 @@
+:root {
+  --background: #ffffff;
+  --foreground: #111827;
+  --primary-member: #2AFC98;
+  --primary-partner: #119DA4;
+  --card-bg: #fff;
+  --card-text: #111827;
+  --card-inner-bg: #f6fef9;
+  --muted-bg: #eafcf4;
+  --muted-text: #b0b0b0;
+  --input-bg: #f6fef9;
+  --input-text: #111827;
+}
+
+.dark {
+  --card-bg: #162c22;
+  --card-text: #f8fafc;
+  --card-inner-bg: #1e3a2a;
+  --muted-bg: #1e3a2a;
+  --muted-text: #6b7280;
+  --input-bg: #1e3a2a;
+  --input-text: #f8fafc;
+  --background: #0f172a;
+  --foreground: #f8fafc;
+}
+
+.bg-background {
+  background-color: var(--background);
+}
+.text-foreground {
+  color: var(--foreground);
+}

@@ -1,0 +1,50 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: var(--header);
+  border-bottom: 1px solid #e5e7eb;
+  top: 0;
+  z-index: 50;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #6e9af1
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.authInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+  font-size: 0.875rem;
+}
+
+.accountText {
+  color: var(--foreground);
+}
+
+.logout {
+  background-color: #ef4444;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 5px;
+  border: none;
+  font-size: 0.8rem;
+  margin-top: 2px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.logout:hover {
+  background-color: #dc2626;
+}
